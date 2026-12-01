@@ -4,7 +4,6 @@
  * Updated with full CV data for:
  * - Dr. med. Kasim Fischer-Rahimov
  * - Dr. med. Tanyo B. Hristov
- * - Herr Habib Pirmoradi
  * - Herr Timur Khabibullin
  */
 (function() {
@@ -69,32 +68,6 @@
             'Degenerative & traumatische Deformitäten',
             'Chronische Schmerzsyndrome (SCS)',
             'ISG-Fusion & Beckenstabilisierung'
-          ]
-        },
-        pirmoradi: {
-          name: 'Herr Habib Pirmoradi',
-          img: 'img/team_habib.webp',
-          role: 'Neurochirurg AiW · Facharzt für Neurochirurgie',
-          degree: 'Approbierter Arzt in Deutschland · Facharzt für Neurochirurgie',
-          qual: 'Approbierter Arzt in Deutschland (Münster) · Facharzt für Neurochirurgie (Universität Isfahan, 2016) mit mehrjähriger chirurgischer Erfahrung · Über 800 eigenständig erfolgreich durchgeführte Operationen (Tumor- & Wirbelsäulenchirurgie) · Fachsprachprüfung Ärztekammer Nordrhein.',
-          experience: [
-            'Studium der Humanmedizin an der Universität Najafabad, Isfahan (1996–2003)',
-            'Facharztausbildung in Neurochirurgie an der Universität Isfahan, Abschluss unter den besten 10 % (2012–2017)',
-            'Facharzt für Neurochirurgie (2016)',
-            'Facharzt für Neurochirurgie am Kowsar Krankenhaus, Sanandaj (Über 800 erfolgreiche Operationen, 2016–2022)',
-            'Facharzt für Neurochirurgie am Milad Krankenhaus, Isfahan (Leitung komplexer neurochirurgischer Eingriffe, Tumor- und Wirbelsäulenchirurgie, 2023–2024)',
-            'Fachsprachprüfung Ärztekammer Nord & Berufserlaubnis als Arzt in Deutschland (2025)',
-            'Assistenzarzt Neurologie & Geriatrie im Elisabethkrankenhaus Recklinghausen (2025)',
-            'Approbation als Arzt in Deutschland (Münster, 2026)',
-            'Neurochirurg in Weiterbildung in der Praxis für Neurochirurgie Mönchengladbach'
-          ],
-          focus: [
-            'Mikrochirurgie',
-            'Wirbelsäulen- & Bandscheibenchirurgie',
-            'Dekompression bei Spinalkanalstenose',
-            'Instrumentierte Wirbelsäulenoperationen',
-            'Hirntumoren & Rückenmarkstumoren',
-            'Schädelchirurgie & Notfallversorgung'
           ]
         },
         khabibullin: {
@@ -185,32 +158,6 @@
             'SI joint fusion & pelvic instrumentation'
           ]
         },
-        pirmoradi: {
-          name: 'Herr Habib Pirmoradi',
-          img: 'img/team_habib.webp',
-          role: 'Neurosurgery Resident (AiW) · Specialist in Neurosurgery',
-          degree: 'Licensed Physician in Germany · Specialist in Neurosurgery',
-          qual: 'Licensed physician in Germany (Approbation Münster) · Specialist in Neurosurgery with extensive surgical track record (Isfahan University, 2016) · Over 800 successfully performed neurosurgical procedures (spine, brain tumors, microsurgery) · Medical Language Examination Medical Chamber North Rhine.',
-          experience: [
-            'Study of Human Medicine at Najafabad University, Isfahan (1996–2003)',
-            'Specialist training in Neurosurgery at Isfahan University, top 10% graduation (2012–2017)',
-            'Specialist in Neurosurgery (2016)',
-            'Specialist Neurosurgeon at Kowsar Hospital, Sanandaj (over 800 successful surgeries, 2016–2022)',
-            'Lead Neurosurgeon at Milad Hospital, Isfahan (complex cranial & spinal surgery, 2023–2024)',
-            'Medical Language Examination & Practice License in Germany (2025)',
-            'Clinical physician in Neurology & Geriatrics, Elisabeth Hospital Recklinghausen (2025)',
-            'Full medical license (Approbation Münster, 2026)',
-            'Resident Neurosurgeon at Practice for Neurosurgery Mönchengladbach'
-          ],
-          focus: [
-            'Microsurgery',
-            'Spine & herniated disc surgery',
-            'Spinal canal decompression',
-            'Instrumented spinal fusion',
-            'Brain and spinal cord tumors',
-            'Cranial surgery & emergency care'
-          ]
-        },
         khabibullin: {
           name: 'Herr Timur Khabibullin',
           img: 'img/team_timur.webp',
@@ -297,32 +244,6 @@
             'Дегенеративные и посттравматические деформации',
             'Хронические болевые синдромы (стимуляция спинного мозга - SCS)',
             'Стабилизация крестцово-подвздошных суставов (КПС)'
-          ]
-        },
-        pirmoradi: {
-          name: 'Хабиб Пирморади',
-          img: 'img/team_habib.webp',
-          role: 'Врач-нейрохирург (AiW) · Специалист по нейрохирургии',
-          degree: 'Апробированный врач в Германии · Врач-специалист по нейрохирургии',
-          qual: 'Врач с государственной апробацией в Германии (Мюнстер) · Врач-специалист по нейрохирургии (Университет Исфахана, 2016) с многолетним опытом самостоятельной хирургической практики · Более 800 успешно проведенных нейрохирургических операций (опухоли, патологии позвоночника, микрохирургия) · Экзамен по медицинскому немецкому языку Ärztekammer Nordrhein.',
-          experience: [
-            'Обучение лечебному делу в Университете Наджафабада, Исфахан (1996–2003)',
-            'Специализация и резидентура по нейрохирургии в Университете Исфахана, выпуск в числе лучших 10% курса (2012–2017)',
-            'Врач-специалист по нейрохирургии (2016)',
-            'Врач-нейрохирург госпиталя Ковсар, Санандадж (более 800 успешных операций, 2016–2022)',
-            'Ведущий специалист-нейрохирург больницы Милад, Исфахан (руководство сложными нейрохирургическими вмешательствами, вертебрология и онкохирургия, 2023–2024)',
-            'Сдача экзамена по медицинскому языку и получение разрешения на врачебную деятельность в Германии (2025)',
-            'Клиническая практика в отделении неврологии и гериатрии госпиталя св. Елизаветы Реклингхаузен (2025)',
-            'Государственная апробация врача в Германии (Мюнстер, 2026)',
-            'Врач-нейрохирург клиники нейрохирургии в Мёнхенгладбахе'
-          ],
-          focus: [
-            'Микрохирургия',
-            'Хирургия позвоночника и межпозвоночных дисков',
-            'Декомпрессия при стенозе позвоночного канала',
-            'Инструментальная стабилизация позвоночника',
-            'Опухоли головного и спинного мозга',
-            'Черепно-мозговая хирургия и экстренная помощь'
           ]
         },
         khabibullin: {
@@ -413,32 +334,6 @@
             'Sakroiliak eklem füzyonu ve pelvik stabilizasyon'
           ]
         },
-        pirmoradi: {
-          name: 'Habib Pirmoradi',
-          img: 'img/team_habib.webp',
-          role: 'Nöroşirürji Asistanı (AiW) · Beyin ve Sinir Cerrahisi Uzmanı',
-          degree: 'Almanya Onaylı Hekim · Nöroşirürji Uzmanı',
-          qual: 'Almanya resmi hekimlik lisansı (Münster Approbation) · Beyin ve Sinir Cerrahisi Uzmanı (İsfahan Üniversitesi, 2016) · 800\'ün üzerinde başarılı ameliyat tecrübesi (tümör ve omurga cerrahisi) · Kuzey Ren Tabipler Odası Tıbbi Dil Sınavı başarısı.',
-          experience: [
-            'Najafabad Üniversitesi Tıp Fakültesi Eğitimi, İsfahan (1996–2003)',
-            'İsfahan Üniversitesi Nöroşirürji Uzmanlık Eğitimi, dönemin ilk %10\'luk derecesi (2012–2017)',
-            'Beyin ve Sinir Cerrahisi Uzmanlığı (2016)',
-            'Kowsar Hastanesi Nöroşirürji Uzman Hekimi, Sanandaj (800\'den fazla başarılı cerrahi, 2016–2022)',
-            'Milad Hastanesi Nöroşirürji Uzmanlığı, İsfahan (kompleks tümör ve omurga cerrahisi yönetimi, 2023–2024)',
-            'Almanya Tıbbi Dil Sınavı ve Çalışma İzni (2025)',
-            'Elisabeth Hastanesi Recklinghausen Nöroloji ve Geriatri Kliniği Hekimliği (2025)',
-            'Almanya Resmi Tıp Denkliği / Approbation (Münster, 2026)',
-            'Mönchengladbach Nöroşirürji Kliniğinde Uzmanlık Eğitimi Alan Hekim'
-          ],
-          focus: [
-            'Mikrocerrahi',
-            'Omurga ve fıtık cerrahisi',
-            'Spinal kanal darlığı dekompresyonu',
-            'Enstrümante omurga cerrahisi',
-            'Beyin ve omurilik tümörleri',
-            'Kafatası cerrahisi ve acil nöroşirürji'
-          ]
-        },
         khabibullin: {
           name: 'Timur Khabibullin',
           img: 'img/team_timur.webp',
@@ -527,32 +422,6 @@
             'تثبيت المفصل العجزي الحرقفي واستقرار الحوض'
           ]
         },
-        pirmoradi: {
-          name: 'السيد حبيب بيرموراذي',
-          img: 'img/team_habib.webp',
-          role: 'طبيب مقيم جراحة الأعصاب (AiW) · أخصائي جراحة الأعصاب',
-          degree: 'طبيب مرخص في ألمانيا · أخصائي جراحة المخ والأعصاب',
-          qual: 'طبيب مرخص معتمد في ألمانيا (ترخيص مونستر Approbation) · أخصائي في جراحة المخ والأعصاب (جامعة أصفهان، 2016) مع سنوات عديدة من الممارسة الجراحية التخصصية · أكثر من 800 عملية جراحية عصبية ناجحة (جراحة الأورام، العمود الفقري، الجراحة المجهرية) · اجتياز اختبار اللغة الطبية التخصصية بنقابة أطباء شمال الراين.',
-          experience: [
-            'دراسة الطب البشري في جامعة نجف آباد، أصفهان (1996–2003)',
-            'التدريب التخصصي والإقامة في جراحة الأعصاب بجامعة أصفهان، التخرج ضمن أفضل 10% (2012–2017)',
-            'أخصائي جراحة المخ والأعصاب (2016)',
-            'أخصائي جراحة الأعصاب بمستشفى كوثر، سنندج (أكثر من 800 عملية جراحية ناجحة، 2016–2022)',
-            'استشاري جراحة الأعصاب بمستشفى ميلاد، أصفهان (إدارة جراحات الأورام والعمود الفقري المعقدة، 2023–2024)',
-            'اجتياز امتحان اللغة الطبية وتصريح مزاولة المهنة في ألمانيا (2025)',
-            'طبيب في قسم الأعصاب وطب الشيخوخة بمستشفى إليزابيث ريكلينغهاوزن (2025)',
-            'ترخيص مزاولة المهنة الطبي الكامل في ألمانيا (مونستر، 2026)',
-            'طبيب مقيم في جراحة الأعصاب في عيادة جراحة الأعصاب بمونشنغلادباخ'
-          ],
-          focus: [
-            'الجراحة المجهرية الدقيقة',
-            'جراحة العمود الفقري والانزلاق الغضروفي',
-            'توسيع القناة الشوكية وتخفيف الضغط العصبي',
-            'عمليات تثبيت واستقرار العمود الفقري',
-            'أورام الدماغ والحبل الشوكي',
-            'جراحة الجمجمة ورعاية الطوارئ'
-          ]
-        },
         khabibullin: {
           name: 'السيد تيمور خابيبولين',
           img: 'img/team_timur.webp',
@@ -639,24 +508,6 @@
             'Degenerativ va travmatik deformatsiyalar hamda beqarorlik',
             'Surunkali ogʻriqlarni davolash (SCS orqa miya stimulyatsiyasi)',
             'ISG sintezi va tos suyagi fiksatsiyasi'
-          ]
-        },
-        pirmoradi: {
-          name: 'Janob Habib Pirmoradi',
-          img: 'img/team_habib.webp',
-          role: 'Neyroxirurgiya shifokor-rezidenti',
-          degree: 'Neyroxirurgiya shifokor-rezidenti',
-          qual: 'Neyroxirurgiya boʻyicha shifokor-rezident · Klinik koʻrik, ambulator operatsiyalar va operatsiyadan keyingi parvarishlashda koʻp yillik tajriba.',
-          experience: [
-            'Eron va Germaniyada umumiy tibbiyot boʻyicha tahsil',
-            'Neyroxirurgiya boʻyicha amaliyot va ixtisoslashuv',
-            'Operatsiyaga tayyorgarlik va operatsiyadan keyingi davolashda faol ishtirok'
-          ],
-          focus: [
-            'Klinik neyroxirurgik tekshiruvlar',
-            'Konservativ umurtqa davolash',
-            'Inyeksion terapiya va blokadalar',
-            'Bemorlarni operatsiyaga tayyorlash'
           ]
         },
         khabibullin: {

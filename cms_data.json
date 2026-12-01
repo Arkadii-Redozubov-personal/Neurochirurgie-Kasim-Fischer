@@ -1000,31 +1000,6 @@
     },
     {
       "tr": {
-        "name": "Bay Habib Pirmoradi",
-        "role": "Asistan Doktor (Nöroşirürji)"
-      },
-      "de": {
-        "name": "Herr Habib Pirmoradi",
-        "role": "Neurochirurg AiW"
-      },
-      "ar": {
-        "name": "السيد حبيب بيرموراذي",
-        "role": "طبيب مقيم جراحة الأعصاب"
-      },
-      "order": 2,
-      "id": "team_3",
-      "en": {
-        "name": "Mr. Habib Pirmoradi",
-        "role": "Neurosurgery Resident"
-      },
-      "ru": {
-        "name": "Г-н Хабиб Пирморади",
-        "role": "Врач-ординатор (нейрохирургия)"
-      },
-      "img": "img/team_habib.webp"
-    },
-    {
-      "tr": {
         "name": "Bay Timur Khabibullin",
         "role": "Asistan Doktor"
       },
@@ -1036,7 +1011,7 @@
         "name": "السيد تيمور خابيبولين",
         "role": "طبيب مساعد"
       },
-      "order": 3,
+      "order": 2,
       "id": "team_4",
       "en": {
         "name": "Mr. Timur Khabibullin",
@@ -1061,7 +1036,7 @@
         "name": "السيدة ميلانا سولتوكييفا",
         "role": "مساعد طبي / مدير"
       },
-      "order": 4,
+      "order": 3,
       "id": "team_5",
       "en": {
         "name": "Ms. Milana Soltukieva",
@@ -1072,31 +1047,6 @@
         "role": "Медицинский ассистент / Менеджер"
       },
       "img": "img/team_milana.webp"
-    },
-    {
-      "tr": {
-        "name": "Bayan Aischat Alikhanova",
-        "role": "Tıbbi Asistan"
-      },
-      "de": {
-        "name": "Frau Aischat Alikhanova",
-        "role": "Medizinische Fachangestellte"
-      },
-      "ar": {
-        "name": "السيدة عائشة أليخانوفا",
-        "role": "مساعد طبي"
-      },
-      "order": 5,
-      "id": "team_6",
-      "en": {
-        "name": "Ms. Aischat Alikhanova",
-        "role": "Medical Assistant"
-      },
-      "ru": {
-        "name": "Г-жа Айшат Алиханова",
-        "role": "Медицинский ассистент"
-      },
-      "img": "img/team_aschat.webp"
     },
     {
       "tr": {
@@ -1111,7 +1061,7 @@
         "name": "السيدة يوليا برينداك",
         "role": "مساعد طبي"
       },
-      "order": 6,
+      "order": 4,
       "id": "team_7",
       "en": {
         "name": "Ms. Yulia Bryndak",
@@ -1136,7 +1086,7 @@
         "name": "السيد موزاييف عبد الوالد",
         "role": "مساعد طبي"
       },
-      "order": 7,
+      "order": 5,
       "id": "team_8",
       "en": {
         "name": "Mr. Muzaev Abdul Valid",
@@ -1161,7 +1111,7 @@
         "name": "السيدة هانا هاريانوفا",
         "role": "مساعد طبي"
       },
-      "order": 8,
+      "order": 6,
       "id": "team_9",
       "en": {
         "name": "Ms. Hana Harianova",
@@ -1172,6 +1122,81 @@
         "role": "Медицинский ассистент"
       },
       "img": "img/team_hana.webp"
+    },
+    {
+      "id": "team_10",
+      "order": 7,
+      "img": "img/team_toyirov.webp",
+      "de": {
+        "name": "Herr Toyirov Jamolkhon",
+        "role": "Medizinischer Fachangestellter"
+      },
+      "en": {
+        "name": "Mr. Toyirov Jamolkhon",
+        "role": "Medical Assistant"
+      },
+      "ru": {
+        "name": "Г-н Тоиров Джамолхон",
+        "role": "Медицинский ассистент"
+      },
+      "tr": {
+        "name": "Bay Toyirov Jamolkhon",
+        "role": "Tıbbi Asistan"
+      },
+      "ar": {
+        "name": "السيد تويروف جمولخون",
+        "role": "مساعد طبي"
+      }
+    },
+    {
+      "id": "team_11",
+      "order": 8,
+      "img": "img/team_mirzokarimov.webp",
+      "de": {
+        "name": "Herr Mirzokarimov Shakhzod",
+        "role": "Medizinischer Fachangestellter"
+      },
+      "en": {
+        "name": "Mr. Mirzokarimov Shakhzod",
+        "role": "Medical Assistant"
+      },
+      "ru": {
+        "name": "Г-н Мирзокаримов Шахзод",
+        "role": "Медицинский ассистент"
+      },
+      "tr": {
+        "name": "Bay Mirzokarimov Shakhzod",
+        "role": "Tıbbi Asistan"
+      },
+      "ar": {
+        "name": "السيد ميرزوكاريموف شاهزود",
+        "role": "مساعد طبي"
+      }
+    },
+    {
+      "id": "team_12",
+      "order": 9,
+      "img": "img/team_abdurahman.webp",
+      "de": {
+        "name": "Herr Abdurahman Aljasem",
+        "role": "Medizinischer Fachangestellter"
+      },
+      "en": {
+        "name": "Mr. Abdurahman Aljasem",
+        "role": "Medical Assistant"
+      },
+      "ru": {
+        "name": "Г-н Абдурахман Альджасем",
+        "role": "Медицинский ассистент"
+      },
+      "tr": {
+        "name": "Bay Abdurahman Aljasem",
+        "role": "Tıbbi Asistan"
+      },
+      "ar": {
+        "name": "السيد عبد الرحمن الجاسم",
+        "role": "مساعد طبي"
+      }
     }
   ],
   "press": [
@@ -1385,7 +1410,7 @@
         "hours": "Telefonla randevu ile",
         "services": "Konsültan nöroşirürji muayenesi · İkinci görüş · Endikasyon tespiti",
         "phone": "(02162) 102 70 80",
-        "address": "Hauptstr. 76, 41747 Viersen",
+        "address": "Theodor-Heuss-Platz 10, 41747 Viersen",
         "transport": "Viersen yaya bölgesinde merkezi konum · Kolay otobüs bağlantıları"
       },
       "city": "Viersen",
@@ -1394,7 +1419,7 @@
         "hours": "Nach telefonischer Vereinbarung",
         "services": "Konsiliarische neurochirurgische Sprechstunde · Zweitmeinungen · Indikationsstellung",
         "phone": "(02162) 102 70 80",
-        "address": "Hauptstr. 76, 41747 Viersen",
+        "address": "Theodor-Heuss-Platz 10, 41747 Viersen",
         "transport": "Zentrale Lage in der Fußgängerzone Viersen · Gute Busverbindungen"
       },
       "ru": {
@@ -1402,7 +1427,7 @@
         "hours": "По предварительной записи по телефону",
         "services": "Консультативный нейрохирургический прием · Второе мнение · Определение показаний",
         "phone": "(02162) 102 70 80",
-        "address": "Hauptstr. 76, 41747 Viersen",
+        "address": "Theodor-Heuss-Platz 10, 41747 Viersen",
         "transport": "Центральное расположение в пешеходной зоне Фирсена · Удобное автобусное сообщение"
       },
       "ar": {
@@ -1410,7 +1435,7 @@
         "hours": "حسب الموعد عبر الهاتف",
         "services": "استشارات جراحة الأعصاب · رأي طبي ثانٍ · تحديد خطة العلاج",
         "phone": "(02162) 102 70 80",
-        "address": "Hauptstr. 76, 41747 Viersen",
+        "address": "Theodor-Heuss-Platz 10, 41747 Viersen",
         "transport": "موقع مركزي في منطقة المشاة في فيرسن · خطوط حافلات ممتازة"
       },
       "id": "branch_2",
@@ -1419,11 +1444,11 @@
         "hours": "By phone appointment",
         "services": "Consulting neurosurgical consultation · Second opinions · Indication assessment",
         "phone": "(02162) 102 70 80",
-        "address": "Hauptstr. 76, 41747 Viersen",
+        "address": "Theodor-Heuss-Platz 10, 41747 Viersen",
         "transport": "Central location in Viersen pedestrian zone · Convenient bus connections"
       },
       "phone": "(02162) 102 70 80",
-      "address": "Hauptstr. 76, 41747 Viersen",
+      "address": "Theodor-Heuss-Platz 10, 41747 Viersen",
       "btn_link": "https://www.doctolib.de/neurochirurgie/moenchengladbach/kasim-fischer",
       "order": 1
     },
